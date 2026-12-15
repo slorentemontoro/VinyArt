@@ -18,25 +18,42 @@
 
 <body>
 	<div class="layout">
-		<aside class="sidebar">
+		<aside class="sidebar" id="site-menu" aria-label="Menú principal" aria-hidden="true" inert>
 			<a class="brand" href="#inicio" aria-label="VinyArt Studio, inicio">
 				<span class="brand-mark" aria-hidden="true"></span>
 				<span class="brand-text"><strong>VinyArt</strong><small>Studio</small></span>
 			</a>
 			<p class="menu-title">Explora</p>
-			<nav aria-label="Menú principal">
+			<nav>
 				<a href="#inicio">Inicio</a>
 				<a href="#historia">Rosalía: historia y música</a>
 				<a href="#nosotros">Sobre nosotros</a>
 			</nav>
+			<details class="sidebar-accordion">
+				<summary>
+					<span class="accordion-title">Un álbum por capítulos</span>
+					<span class="accordion-action">
+						<span class="accordion-more">Leer más</span>
+						<span class="accordion-less">Leer menos</span>
+						<span class="accordion-indicator" aria-hidden="true">+</span>
+					</span>
+				</summary>
+				<p><em>EL MAL QUERER</em> combina raíces flamencas y producción contemporánea en una historia musical
+					dividida en capítulos.</p>
+			</details>
 			<p class="sidebar-bottom">Música con historia.<br>Escucha a nuestra manera.</p>
 		</aside>
+		<button class="menu-backdrop" type="button" aria-label="Cerrar menú" hidden></button>
 
 
 		<!-- Cosas para que de conflicto con el main, que no se vean en la página pero que estén en el código. -->
 
 		<main>
 			<div class="theme-toolbar">
+				<button class="menu-toggle" type="button" aria-controls="site-menu" aria-expanded="false">
+					<span class="menu-toggle-icon" aria-hidden="true"><span></span></span>
+					<span>Menú</span>
+				</button>
 				<label class="theme-toggle" for="theme-toggle">
 					<input id="theme-toggle" type="checkbox" role="switch"
 						aria-label="Cambiar entre modo claro y modo oscuro">
